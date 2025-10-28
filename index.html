@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>bhagwati auto work shop</title>
+  <meta name="description" content="Auto Care Workshop – Car service, repair, detailing, tire & battery solutions. Fast, reliable and pocket-friendly." />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111823;
+      --muted:#99a3b3;
+      --text:#e8eef7;
+      --brand:#2ee6a6;
+      --brand-2:#5ea7ff;
+      --ring: rgba(46,230,166,.35);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.219);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Arial;
+      color:var(--text); background:linear-gradient(180deg,#0b0f14,#0b0f14 40%, #0c1118), radial-gradient(1200px 600px at 80% -10%, rgba(94,167,255,.15), transparent 60%), radial-gradient(900px 500px at 10% 20%, rgba(46,230,166,.12), transparent 60%);
+    }
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{width:min(1100px, 92%); margin-inline:auto}
+
+    .nav{position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(10px); background:rgba(11,15,20,.6); border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav-wrap{display:flex; align-items:center; justify-content:space-between; padding:.9rem 0}
+    .brand{display:flex; align-items:center; gap:.6rem; font-weight:700; letter-spacing:.3px}
+    .logo{
+      width:36px; height:36px; display:grid; place-items:center; border-radius:10px; background:linear-gradient(135deg,var(--brand),var(--brand-2)); box-shadow:0 6px 18px rgba(46,230,166,.35)
+    }
+    .logo svg{width:22px; height:22px; fill:#0b0f14}
+    .nav a.link{opacity:.9; padding:.4rem .7rem; border-radius:10px}
+    .nav a.link:hover{background:rgba(255,255,255,.06)}
+    .cta{background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:#0b0f14; padding:.6rem 1rem; border-radius:12px; font-weight:700; box-shadow:0 8px 20px var(--ring); border:0}
+ </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="Auto Care Workshop">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img" aria-label="logo"><path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Zm0 2a8 8 0 0 1 7.75 6h-4.33a3.5 3.5 0 0 0-6.84 0H4.25A8 8 0 0 1 12 4Zm0 16a8 8 0 0 1-7.75-6h6.58a3.49 3.49 0 0 0 2.34.9 3.49 3.49 0 0 0 2.34-.9h6.58A8 8 0 0 1 12 20Z"/></svg>
+        </span>
+        <span>bhagwati auto work shop</span>
+      </a>
+      <div class="links">
+        <a class="link" href="services.html">Services</a>
+        <a class="link" href="pricing.html">Pricing</a>
+        <a class="link" href="gallery.html">Gallery</a>
+        <a class="link" href="contact.html">Contact</a>
+      </div>
+      <a href="#contact" class="cta">Book Now</a>
+    </div>
+  </nav>
+  
+  <section id="home" style="padding:4rem 0; text-align:center;">
+    <div class="container">
+      <h1 style="font-size:2.5rem; margin-bottom:1rem;">Professional Car Care & Repair</h1>
+      <p style="max-width:600px; margin:0 auto 2rem; color:var(--muted);">
+        From quick oil changes to full car repair – we’ve got you covered with expert service, genuine parts, and affordable pricing.
+      </p>
+      <a href="contact.html" class="cta">Book Your Service</a>
+    </div>
+  </section>
+
+  <section id="about" style="padding:4rem 0; background:var(--card); border-radius:var(--radius); margin:2rem auto;">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom:1.5rem;">About Us</h2>
+      <p style="max-width:700px; margin:0 auto; text-align:center; color:var(--muted);">
+        bhagwati auto work shop, we believe in reliable, transparent and quick service. Our team of trained professionals ensures your vehicle gets the best care possible.
+      </p>
+    </div>
+  </section>
+
+  <section id="services" style="padding:4rem 0;">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom:2rem;">Our Services</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem;">
+        <div style="background:var(--card); padding:1.5rem; border-radius:var(--radius); box-shadow:var(--shadow);">
+          <h3>General Service</h3>
+          <p style="color:var(--muted);">Engine oil, filters, brakes and regular checkups.</p>
+        </div>
+        <div style="background:var(--card); padding:1.5rem; border-radius:var(--radius); box-shadow:var(--shadow);">
+          <h3>AC & Electrical</h3>
+          <p style="color:var(--muted);">AC servicing, battery replacement and wiring fixes.</p>
+        </div>
+        <div style="background:var(--card); padding:1.5rem; border-radius:var(--radius); box-shadow:var(--shadow);">
+          <h3>Detailing</h3>
+          <p style="color:var(--muted);">Car wash, polishing, ceramic coating and interior cleaning.</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="services.html" class="cta">View All Services</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
